@@ -21,13 +21,7 @@
 NanuqFi is a **protocol-agnostic, AI-powered yield routing layer** for DeFi. Instead of manually moving funds between lending protocols, users deposit USDC, choose a risk level (Moderate or Aggressive), and our AI keeper continuously routes capital to the best risk-adjusted yield across multiple protocols.
 
 <div align="center">
-
-```
-User deposits USDC → On-chain Allocator → AI Keeper scores protocols → Capital routes to best yield
-                                               ↕
-                                    Kamino  ·  Marginfi  ·  Lulo
-```
-
+<img src="https://raw.githubusercontent.com/nanuqfi/.github/main/assets/flow.svg" alt="NanuqFi Architecture Flow" width="800" />
 </div>
 
 ## How It Works

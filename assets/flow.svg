@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160" fill="none">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .label { fill: #e2e8f0; font-size: 13px; font-weight: 600; }
+    .sublabel { fill: #94a3b8; font-size: 11px; }
+    .box { rx: 12; ry: 12; }
+    .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    .protocol-text { fill: #94a3b8; font-size: 11px; font-weight: 500; }
+    .divider { stroke: #334155; stroke-width: 1; stroke-dasharray: 4,4; }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#38bdf8"/>
+    </marker>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- User -->
+  <rect x="20" y="40" width="130" height="70" class="box" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="85" y="70" text-anchor="middle" class="label">User</text>
+  <text x="85" y="88" text-anchor="middle" class="sublabel">Deposits USDC</text>
+
+  <!-- Arrow 1 -->
+  <line x1="150" y1="75" x2="195" y2="75" class="arrow"/>
+
+  <!-- Allocator -->
+  <rect x="200" y="30" width="150" height="90" class="box" fill="#0f172a" stroke="#0ea5e9" stroke-width="1.5"/>
+  <rect x="200" y="30" width="150" height="90" class="box" fill="url(#glow)"/>
+  <text x="275" y="62" text-anchor="middle" class="label">On-chain Allocator</text>
+  <text x="275" y="80" text-anchor="middle" class="sublabel">27 instructions</text>
+  <text x="275" y="96" text-anchor="middle" class="sublabel">Enforces guardrails</text>
+
+  <!-- Arrow 2 -->
+  <line x1="350" y1="75" x2="395" y2="75" class="arrow"/>
+
+  <!-- AI Keeper -->
+  <rect x="400" y="30" width="150" height="90" class="box" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="475" y="62" text-anchor="middle" class="label">AI Keeper</text>
+  <text x="475" y="80" text-anchor="middle" class="sublabel">Scores protocols</text>
+  <text x="475" y="96" text-anchor="middle" class="sublabel">Claude AI regime detection</text>
+
+  <!-- Arrow 3 -->
+  <line x1="550" y1="75" x2="595" y2="75" class="arrow"/>
+
+  <!-- Protocols -->
+  <rect x="600" y="15" width="180" height="130" class="box" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="690" y="42" text-anchor="middle" class="label">Yield Protocols</text>
+  <line x1="615" y1="52" x2="765" y2="52" class="divider"/>
+  <circle cx="632" cy="72" r="4" fill="#10b981"/>
+  <text x="645" y="76" class="protocol-text">Kamino</text>
+  <circle cx="632" cy="96" r="4" fill="#0ea5e9"/>
+  <text x="645" y="100" class="protocol-text">Marginfi</text>
+  <circle cx="632" cy="120" r="4" fill="#f59e0b"/>
+  <text x="645" y="124" class="protocol-text">Lulo</text>
+  <text x="740" y="76" class="protocol-text" text-anchor="end">8.2%</text>
+  <text x="740" y="100" class="protocol-text" text-anchor="end">6.5%</text>
+  <text x="740" y="124" class="protocol-text" text-anchor="end">7.3%</text>
+</svg>
