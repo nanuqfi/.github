@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nanuqfi/nanuqfi/main/assets/logo.svg" alt="NanuqFi" width="80" />
+<img src="https://raw.githubusercontent.com/nanuqfi/nanuqfi/main/assets/logo.png" alt="NanuqFi" width="80" />
 
 # NanuqFi
 
